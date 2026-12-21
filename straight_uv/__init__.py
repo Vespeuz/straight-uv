@@ -1,7 +1,7 @@
 bl_info = {
     "name": "Straight UV",
-    "author": "NoelHuang",
-    "version": (1, 0, 0),
+    "author": "Vespeuz",
+    "version": (1, 0, 1),
     "blender": (4, 2, 0),
     "location": "3D Viewport > Sidebar (N) > Straight UV",
     "description": "Project each selected face along its own normal and lay all faces out in one straight UV strip",

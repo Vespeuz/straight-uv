@@ -22,7 +22,7 @@
 
   <!-- left: copy -->
   <rect x="64" y="58" width="22" height="4" rx="2" fill="url(#accent)"/>
-  <text x="96" y="66" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" font-weight="700" letter-spacing="3" fill="#FF8A47">BLENDER ADD-ON · VERSION 1.0.0</text>
+  <text x="96" y="66" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" font-weight="700" letter-spacing="3" fill="#FF8A47">BLENDER ADD-ON · VERSION 1.0.1</text>
   <text x="60" y="160" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="84" font-weight="800" letter-spacing="-2.5" fill="#FFFFFF">Straight UV</text>
   <text x="64" y="210" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="27" font-weight="400" fill="#AEB7C6">Selected faces <tspan fill="#FF7A33" font-weight="700">→</tspan> one straight UV strip.</text>
   <text x="64" y="260" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#6E788A">HORIZONTAL · VERTICAL · TEXEL DENSITY · 0–1 NORMALIZE</text>

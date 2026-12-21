@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Vespeuz/straight-uv/releases/latest"><img src="https://img.shields.io/badge/VERSION-1.0.0-FF5A1C?style=for-the-badge" alt="Version 1.0.0"></a>
+  <a href="https://github.com/Vespeuz/straight-uv/releases/latest"><img src="https://img.shields.io/badge/VERSION-1.0.1-FF5A1C?style=for-the-badge" alt="Version 1.0.1"></a>
   <img src="https://img.shields.io/badge/BLENDER-4.2%2B%20%7C%20TESTED%205.2-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender 4.2+, tested on 5.2">
   <img src="https://img.shields.io/badge/SINGLE%20FILE-NO%20DEPENDENCIES-2F81F7?style=for-the-badge&logo=python&logoColor=white" alt="Single file, no dependencies">
   <img src="https://img.shields.io/badge/MULTI--OBJECT-ONE%20STRIP-2EA043?style=for-the-badge" alt="Multi-object, one strip">
@@ -106,4 +106,4 @@ straight-uv
 
 Open an issue → **[github.com/Vespeuz/straight-uv/issues](https://github.com/Vespeuz/straight-uv/issues)**
 
-**Version 1.0.0** · Add-on by **NoelHuang**
+**Version 1.0.1** · Made with ❤️ by **[Vespeuz](https://github.com/Vespeuz)**
