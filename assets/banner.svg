@@ -1,63 +1,105 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Straight UV — Blender add-on">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Straight UV — Blender add-on: selected faces to one straight UV strip">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#12151B"/>
-      <stop offset="1" stop-color="#0B0D11"/>
-    </linearGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.4" fill="#2A3140"/>
+    <pattern id="gridMinor" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#E8E1D1" stroke-width="1"/>
     </pattern>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FF9A4D"/>
-      <stop offset="1" stop-color="#FF5A1C"/>
-    </linearGradient>
+    <pattern id="gridMajor" width="100" height="100" patternUnits="userSpaceOnUse">
+      <path d="M100 0H0V100" fill="none" stroke="#DDD4C0" stroke-width="1.2"/>
+    </pattern>
+    <pattern id="checker" width="44" height="44" patternUnits="userSpaceOnUse">
+      <rect width="44" height="44" fill="#FFFFFF"/>
+      <rect x="0" y="0" width="22" height="22" fill="#ECF0FC"/>
+      <rect x="22" y="22" width="22" height="22" fill="#ECF0FC"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="1280" height="320" rx="24"/>
+    </clipPath>
     <clipPath id="tile">
-      <rect x="760" y="76" width="456" height="140" rx="16"/>
+      <rect x="770" y="48" width="442" height="204" rx="16"/>
     </clipPath>
   </defs>
 
-  <rect width="1280" height="300" rx="24" fill="url(#bg)"/>
-  <rect x="640" y="0" width="640" height="300" rx="24" fill="url(#dots)" opacity="0.55"/>
-  <rect x="0.75" y="0.75" width="1278.5" height="298.5" rx="23.25" fill="none" stroke="#262D3A" stroke-width="1.5"/>
-
-  <!-- left: copy -->
-  <rect x="64" y="58" width="22" height="4" rx="2" fill="url(#accent)"/>
-  <text x="96" y="66" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" font-weight="700" letter-spacing="3" fill="#FF8A47">BLENDER ADD-ON · VERSION 1.0.1</text>
-  <text x="60" y="160" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="84" font-weight="800" letter-spacing="-2.5" fill="#FFFFFF">Straight UV</text>
-  <text x="64" y="210" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="27" font-weight="400" fill="#AEB7C6">Selected faces <tspan fill="#FF7A33" font-weight="700">→</tspan> one straight UV strip.</text>
-  <text x="64" y="260" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#6E788A">HORIZONTAL · VERTICAL · TEXEL DENSITY · 0–1 NORMALIZE</text>
-
-  <!-- right: UV strip illustration -->
-  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
-    <rect x="760" y="76" width="456" height="140" rx="16" fill="#141922" stroke="#2A3342" stroke-width="2"/>
-    <text x="782" y="101" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="2" fill="#7F8A9C">UV STRIP</text>
-    <text x="1194" y="101" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#7F8A9C">0 → 1</text>
-
-    <!-- strip segments, contiguous, sitting on one baseline -->
-    <g clip-path="url(#tile)">
-      <!-- seg 1 -->
-      <rect x="788" y="126" width="116" height="64" fill="#1D2635" stroke="#FF7A33" stroke-width="2"/>
-      <line x1="826.7" y1="126" x2="826.7" y2="190" stroke="#2E3A4E" stroke-width="1"/>
-      <line x1="865.3" y1="126" x2="865.3" y2="190" stroke="#2E3A4E" stroke-width="1"/>
-      <!-- seg 2 -->
-      <rect x="904" y="150" width="68" height="40" fill="#232E40" stroke="#445570" stroke-width="2"/>
-      <!-- seg 3 -->
-      <rect x="972" y="134" width="124" height="56" fill="#1D2635" stroke="#FF7A33" stroke-width="2"/>
-      <line x1="1013.3" y1="134" x2="1013.3" y2="190" stroke="#2E3A4E" stroke-width="1"/>
-      <line x1="1054.7" y1="134" x2="1054.7" y2="190" stroke="#2E3A4E" stroke-width="1"/>
-      <!-- seg 4 -->
-      <rect x="1096" y="144" width="92" height="46" fill="#232E40" stroke="#445570" stroke-width="2"/>
-      <!-- baseline -->
-      <line x1="760" y1="191" x2="1216" y2="191" stroke="#FF7A33" stroke-width="2.5"/>
-    </g>
-    <text x="796" y="144" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#93A0B4">01</text>
-    <text x="912" y="168" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#93A0B4">02</text>
-    <text x="1034" y="152" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#93A0B4">03</text>
-    <text x="1104" y="162" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#93A0B4">04</text>
-
-    <!-- pill -->
-    <rect x="886" y="234" width="204" height="32" rx="16" fill="#171C24" stroke="#2A3342" stroke-width="1.5"/>
-    <circle cx="907" cy="250" r="4" fill="#FF7A33"/>
-    <text x="920" y="255" font-size="15" fill="#AEB7C6">one face, <tspan fill="#FFFFFF" font-weight="700">one segment</tspan></text>
+  <!-- paper + graph grid -->
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="320" fill="#F4EFE3"/>
+    <rect width="1280" height="320" fill="url(#gridMinor)"/>
+    <rect width="1280" height="320" fill="url(#gridMajor)"/>
   </g>
+  <rect x="0.75" y="0.75" width="1278.5" height="318.5" rx="23.25" fill="none" stroke="#CFC6B2" stroke-width="1.5"/>
+
+  <!-- kicker chips -->
+  <rect x="64" y="44" width="154" height="28" rx="7" fill="#141824"/>
+  <text x="141" y="63" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#FFFFFF">BLENDER ADD-ON</text>
+  <rect x="228" y="44" width="76" height="28" rx="7" fill="#FFCE3A" stroke="#141824" stroke-width="1.5"/>
+  <text x="266" y="63" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1" fill="#141824">v1.0.1</text>
+
+  <!-- title + subtitle -->
+  <text x="60" y="164" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="96" font-weight="700" letter-spacing="-2.5" fill="#141824">Straight <tspan fill="#2A46FF">UV</tspan></text>
+  <text x="64" y="208" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="500" fill="#39405A">Selected faces <tspan fill="#2A46FF" font-weight="700">→</tspan> one straight UV strip.</text>
+
+  <!-- feature chips -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#141824">
+    <rect x="64" y="238" width="192" height="30" rx="8" fill="#FFFDF7" stroke="#141824" stroke-width="1.5"/>
+    <circle cx="82" cy="253" r="3.5" fill="#2A46FF"/>
+    <text x="94" y="258">Horizontal / Vertical</text>
+
+    <rect x="266" y="238" width="196" height="30" rx="8" fill="#FFFDF7" stroke="#141824" stroke-width="1.5"/>
+    <circle cx="284" cy="253" r="3.5" fill="#FFCE3A" stroke="#141824" stroke-width="1.2"/>
+    <text x="296" y="258">Texel / Uniform Height</text>
+
+    <rect x="472" y="238" width="148" height="30" rx="8" fill="#FFFDF7" stroke="#141824" stroke-width="1.5"/>
+    <circle cx="490" cy="253" r="3.5" fill="#2A46FF"/>
+    <text x="502" y="258">Normalize 0–1</text>
+  </g>
+
+  <!-- UV tile card with offset ink shadow -->
+  <rect x="778" y="56" width="442" height="204" rx="16" fill="#141824"/>
+  <rect x="770" y="48" width="442" height="204" rx="16" fill="#FFFFFF" stroke="#141824" stroke-width="2"/>
+
+  <g clip-path="url(#tile)">
+    <!-- checkerboard plot area -->
+    <rect x="770" y="86" width="442" height="134" fill="url(#checker)"/>
+    <rect x="770" y="48" width="442" height="38" fill="#FFFFFF"/>
+    <rect x="770" y="220" width="442" height="32" fill="#FFFFFF"/>
+    <line x1="770" y1="86" x2="1212" y2="86" stroke="#D5DBEC" stroke-width="1.5"/>
+    <line x1="770" y1="220" x2="1212" y2="220" stroke="#D5DBEC" stroke-width="1.5"/>
+  </g>
+
+  <!-- tile header -->
+  <circle cx="790" cy="68" r="4" fill="#2A46FF"/>
+  <text x="800" y="72.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#141824">UV TILE</text>
+  <text x="1196" y="72.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="600" letter-spacing="1.5" fill="#596079">9 FACES · 1 STRIP</text>
+
+  <!-- islands: one straight strip, bottom aligned -->
+    <rect x="786" y="158" width="46" height="48" rx="3" fill="#FFFFFF" stroke="#2A46FF" stroke-width="2.2"/>
+    <text x="793" y="198" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#2A46FF">01</text>
+    <rect x="839" y="124" width="34" height="82" rx="3" fill="#2A46FF" stroke="#2A46FF" stroke-width="2.2"/>
+    <text x="846" y="198" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">02</text>
+    <rect x="880" y="142" width="42" height="64" rx="3" fill="#FFFFFF" stroke="#2A46FF" stroke-width="2.2"/>
+    <text x="887" y="198" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#2A46FF">03</text>
+    <rect x="929" y="170" width="28" height="36" rx="3" fill="#FFCE3A" stroke="#141824" stroke-width="2.2"/>
+    <text x="936" y="198" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#141824">04</text>
+    <rect x="964" y="114" width="56" height="92" rx="3" fill="#FFFFFF" stroke="#2A46FF" stroke-width="2.2"/>
+    <text x="971" y="198" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#2A46FF">05</text>
+    <rect x="1027" y="150" width="36" height="56" rx="3" fill="#141824" stroke="#141824" stroke-width="2.2"/>
+    <text x="1034" y="198" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#FFCE3A">06</text>
+    <rect x="1070" y="132" width="48" height="74" rx="3" fill="#FFFFFF" stroke="#2A46FF" stroke-width="2.2"/>
+    <text x="1077" y="198" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#2A46FF">07</text>
+    <rect x="1125" y="164" width="32" height="42" rx="3" fill="#FFCE3A" stroke="#141824" stroke-width="2.2"/>
+    <text x="1132" y="198" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#141824">08</text>
+    <rect x="1164" y="146" width="32" height="60" rx="3" fill="#2A46FF" stroke="#2A46FF" stroke-width="2.2"/>
+    <text x="1171" y="198" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">09</text>
+
+  <!-- baseline + ruler ticks -->
+  <line x1="786" y1="207" x2="1196" y2="207" stroke="#141824" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="786" y1="207" x2="786" y2="217" stroke="#9AA1B5" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="888.5" y1="207" x2="888.5" y2="217" stroke="#9AA1B5" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="991" y1="207" x2="991" y2="217" stroke="#9AA1B5" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="1093.5" y1="207" x2="1093.5" y2="217" stroke="#9AA1B5" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="1196" y1="207" x2="1196" y2="217" stroke="#9AA1B5" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- axis labels -->
+  <text x="786" y="236" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#141824">0</text>
+  <text x="991" y="236" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="600" letter-spacing="1.6" fill="#596079">NORMALIZED TO THE 0–1 TILE</text>
+  <text x="1196" y="236" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#141824">1</text>
 </svg>
